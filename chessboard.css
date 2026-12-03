@@ -1,0 +1,48 @@
+/* Classic, high-contrast chessboard and clearly differentiated Staunton-style glyphs. */
+.board {
+  border: 8px solid #493729;
+  border-radius: 2px;
+  box-shadow: 0 12px 32px #0008;
+}
+
+.square.light {
+  background: #f0d9b5;
+  color: #f7f1e7;
+}
+
+.square.dark {
+  background: #b58863;
+  color: #f7f1e7;
+}
+
+.square .piece {
+  display: block;
+  font-family: "DejaVu Sans", "Segoe UI Symbol", "Noto Sans Symbols 2", serif;
+  font-weight: 700;
+  line-height: 1;
+  transform: translateY(-1px);
+  -webkit-text-stroke: 0.35px currentColor;
+}
+
+/* Use the actual black chess glyphs in near-black, with a light edge so they
+   remain legible on both board colors. White pieces stay ivory with a dark edge. */
+.square[aria-label*="black "] .piece {
+  color: #171411;
+  text-shadow: 0 1px 0 #f0d9b5, 1px 0 0 #f0d9b5, -1px 0 0 #f0d9b5, 0 -1px 0 #f0d9b5;
+}
+
+.square[aria-label*="white "] .piece {
+  color: #fffdf6;
+  text-shadow: 0 1px 0 #493729, 1px 0 0 #493729, -1px 0 0 #493729, 0 -1px 0 #493729;
+}
+
+.square.selected { background: #cdd16a; }
+.square.last { box-shadow: inset 0 0 0 4px #e6c85caa; }
+.square.target .dot { background: #49372988; }
+.square.capture::after { border-color: #493729aa; }
+.square .coords { color: #493729; text-shadow: none; }
+.square.dark .coords { color: #f5ead8; }
+
+@media (max-width: 760px) {
+  .board { border-width: 5px; }
+}
