@@ -4,7 +4,7 @@
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17251f"><title>Checkmate — Chess</title>
   <link rel="stylesheet" href="style.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/chess.js@0.10.3/chess.js'"></script>
   <script type="module" src="app.js"></script>
 </head>
 <body>
@@ -55,7 +55,7 @@
       <header class="topbar"><button class="back-button" data-home>← Menu</button><div class="brand-small">♞ CHESS SCHOOL</div><span></span></header>
       <div class="lesson-card"><p class="eyebrow">THE BEGINNER'S GUIDE</p><h1>Learn chess.</h1><p class="muted">The goal is to checkmate the other king: attack it so it cannot escape.</p>
         <div class="lesson-progress"><div id="progress-bar"></div></div><p id="lesson-count" class="eyebrow">LESSON 1 OF 6</p>
-        <div id="lesson-icon" class="lesson-icon">♙</div><h2 id="lesson-title">The pawn</h2><p id="lesson-text">Pawns move forward one square. On their first move, they may move forward two squares. They capture diagonally.</p>
+        <div id="lesson-icon" class="lesson-icon">♙</div><h2 id="lesson-title">The pawn</h2><p id="lesson-text">Pawns move forward one square.</p>
         <div class="lesson-nav"><button id="lesson-prev" class="secondary">← Back</button><button id="lesson-next" class="primary-button">Next lesson →</button></div>
       </div>
     </section>
