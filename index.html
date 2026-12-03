@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17251f"><title>Checkmate — Chess</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main id="app">
+    <section id="home" class="screen home-screen">
+      <div class="brand-mark">♞</div><p class="eyebrow">YOUR NEXT MOVE STARTS HERE</p>
+      <h1>CHECKMATE<span>.</span></h1><p class="subtitle">A little strategy goes a long way.</p>
+      <div class="menu">
+        <button class="menu-button primary" data-screen="local">♟ &nbsp; PLAY CHESS <span>Two players · one device</span></button>
+        <button class="menu-button" data-screen="online">⌁ &nbsp; PLAY MULTIPLAYER <span>Play with someone online</span></button>
+        <button class="menu-button" data-screen="tutorial">✦ &nbsp; TUTORIAL <span>Learn the rules, one move at a time</span></button>
+      </div>
+      <p class="tiny">Free to play · Works on desktop and mobile</p>
+    </section>
+
+    <section id="game" class="screen hidden">
+      <header class="topbar"><button class="back-button" data-home>← Menu</button><div class="brand-small">♞ CHECKMATE</div><button id="flip" class="icon-button" title="Flip board">↻</button></header>
+      <div class="game-layout">
+        <section class="board-panel">
+          <div class="player-strip"><span class="avatar black">♚</span><div><b id="black-name">Black</b><small id="black-caption">Waiting for White</small></div><span class="turn-dot" id="black-dot"></span></div>
+          <div id="board" class="board" aria-label="Chess board"></div>
+          <div class="player-strip"><span class="avatar white">♔</span><div><b id="white-name">White</b><small id="white-caption">Your turn</small></div><span class="turn-dot active" id="white-dot"></span></div>
+        </section>
+        <aside class="side-panel">
+          <div class="status-card"><p class="eyebrow">GAME STATUS</p><h2 id="status">White to move</h2><p id="status-note">Select a piece to see its legal moves.</p></div>
+          <div class="action-row"><button id="undo" class="secondary">↶ Undo</button><button id="restart" class="secondary">↻ New game</button></div>
+          <div class="moves-card"><div class="card-heading">MOVE HISTORY</div><ol id="moves" class="moves-list"><li class="empty">The first move is yours.</li></ol></div>
+          <div id="online-info" class="online-info hidden"></div>
+          <button id="copy-room" class="secondary hidden">Copy room code</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="online" class="screen hidden narrow-screen">
+      <header class="topbar"><button class="back-button" data-home>← Menu</button><div class="brand-small">♞ MULTIPLAYER</div><span></span></header>
+      <div class="setup-card"><p class="eyebrow">PLAY WITH A FRIEND</p><h1>Make your move.</h1><p class="muted">Create a room and share its code, or join a friend's room.</p>
+        <label>Your display name<input id="player-name" maxlength="18" placeholder="e.g. Alex"></label>
+        <button id="create-room" class="menu-button primary">Create a room <span>You'll play as White</span></button>
+        <div class="or">OR JOIN A ROOM</div>
+        <label>Room code<input id="room-input" maxlength="6" placeholder="6-character code" autocapitalize="characters"></label>
+        <button id="join-room" class="menu-button">Join room <span>You'll play as Black</span></button>
+        <p id="online-error" class="error"></p>
+        <p class="tiny">Online play needs the free Firebase setup described in README.md.</p>
+      </div>
+    </section>
+
+    <section id="tutorial" class="screen hidden narrow-screen">
+      <header class="topbar"><button class="back-button" data-home>← Menu</button><div class="brand-small">♞ CHESS SCHOOL</div><span></span></header>
+      <div class="lesson-card"><p class="eyebrow">THE BEGINNER'S GUIDE</p><h1>Learn chess.</h1><p class="muted">The goal is to checkmate the other king: attack it so it cannot escape.</p>
+        <div class="lesson-progress"><div id="progress-bar"></div></div><p id="lesson-count" class="eyebrow">LESSON 1 OF 6</p>
+        <div id="lesson-icon" class="lesson-icon">♙</div><h2 id="lesson-title">The pawn</h2><p id="lesson-text">Pawns move forward one square. On their first move, they may move forward two squares. They capture diagonally.</p>
+        <div class="lesson-nav"><button id="lesson-prev" class="secondary">← Back</button><button id="lesson-next" class="primary-button">Next lesson →</button></div>
+      </div>
+    </section>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+</body></html>
