@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Chess rook">
+ <g fill="#171411" stroke="#171411" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M25 19h12v10h10V19h12v10h10V19h12v22H25z"/>
+  <path d="M31 42h38l-4 23H35zM28 66h44l5 10H23zM20 79h60v9H20zM16 90h68v5H16z"/>
+ </g>
+</svg>

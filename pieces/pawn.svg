@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Chess pawn">
+ <g fill="#171411" stroke="#171411" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="50" cy="29" r="13"/>
+  <path d="M39 44h22l-4 20 10 10H33l10-10z"/>
+  <path d="M30 76h40l6 9H24zM19 88h62v7H19z"/>
+ </g>
+</svg>

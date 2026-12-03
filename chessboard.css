@@ -1,48 +1,31 @@
-/* Classic, high-contrast chessboard and clearly differentiated Staunton-style glyphs. */
-.board {
-  border: 8px solid #493729;
-  border-radius: 2px;
-  box-shadow: 0 12px 32px #0008;
-}
-
-.square.light {
-  background: #f0d9b5;
-  color: #f7f1e7;
-}
-
-.square.dark {
-  background: #b58863;
-  color: #f7f1e7;
-}
-
+/* Classic board with local vector piece artwork (not emoji/font glyphs). */
+.board { border: 8px solid #493729; border-radius: 2px; box-shadow: 0 12px 32px #0008; }
+.square.light { background: #f0d9b5; color: #f7f1e7; }
+.square.dark { background: #b58863; color: #f7f1e7; }
 .square .piece {
   display: block;
-  font-family: "DejaVu Sans", "Segoe UI Symbol", "Noto Sans Symbols 2", serif;
-  font-weight: 700;
-  line-height: 1;
-  transform: translateY(-1px);
-  -webkit-text-stroke: 0.35px currentColor;
+  width: 82%;
+  height: 82%;
+  font-size: 0;
+  line-height: 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  filter: drop-shadow(0 1px 1px #0005);
+  pointer-events: none;
 }
-
-/* Use the actual black chess glyphs in near-black, with a light edge so they
-   remain legible on both board colors. White pieces stay ivory with a dark edge. */
-.square[aria-label*="black "] .piece {
-  color: #171411;
-  text-shadow: 0 1px 0 #f0d9b5, 1px 0 0 #f0d9b5, -1px 0 0 #f0d9b5, 0 -1px 0 #f0d9b5;
-}
-
-.square[aria-label*="white "] .piece {
-  color: #fffdf6;
-  text-shadow: 0 1px 0 #493729, 1px 0 0 #493729, -1px 0 0 #493729, 0 -1px 0 #493729;
-}
-
+.square[aria-label$=" k"] .piece { background-image: url("pieces/king.svg"); }
+.square[aria-label$=" q"] .piece { background-image: url("pieces/queen.svg"); }
+.square[aria-label$=" r"] .piece { background-image: url("pieces/rook.svg"); }
+.square[aria-label$=" b"] .piece { background-image: url("pieces/bishop.svg"); }
+.square[aria-label$=" n"] .piece { background-image: url("pieces/knight.svg"); }
+.square[aria-label$=" p"] .piece { background-image: url("pieces/pawn.svg"); }
+/* White pieces use the same carefully drawn forms in ivory; black pieces remain near-black. */
+.square[aria-label*="white "] .piece { filter: brightness(0) invert(1) drop-shadow(0 1px 1px #493729); }
 .square.selected { background: #cdd16a; }
 .square.last { box-shadow: inset 0 0 0 4px #e6c85caa; }
 .square.target .dot { background: #49372988; }
 .square.capture::after { border-color: #493729aa; }
 .square .coords { color: #493729; text-shadow: none; }
 .square.dark .coords { color: #f5ead8; }
-
-@media (max-width: 760px) {
-  .board { border-width: 5px; }
-}
+@media (max-width: 760px) { .board { border-width: 5px; } }

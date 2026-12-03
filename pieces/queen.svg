@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Chess queen">
+ <g fill="#171411" stroke="#171411" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="20" cy="26" r="6"/><circle cx="40" cy="17" r="6"/><circle cx="60" cy="17" r="6"/><circle cx="80" cy="26" r="6"/>
+  <path d="m20 32 9 29h42l9-29-20 18-10-25-10 25z"/>
+  <path d="M30 64h40l5 9H25zM22 76h56v9H22zM18 88h64v7H18z"/>
+ </g>
+</svg>

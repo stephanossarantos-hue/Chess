@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Chess knight">
+ <g fill="#171411" stroke="#171411" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M25 80c4-13 3-24-3-35 8-2 12-9 12-18 10 3 19 1 27-6 2 11 9 18 20 21-7 9-9 19-6 30l8 8H23z"/>
+  <path d="M35 44c10 2 19 0 27-7M29 70h43l8 10H23zM19 84h62v8H19zM16 92h68v4H16z"/>
+  <circle cx="58" cy="31" r="2.5" fill="#f0d9b5" stroke="none"/>
+ </g>
+</svg>

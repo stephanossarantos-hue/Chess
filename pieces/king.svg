@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Chess king">
+ <g fill="#171411" stroke="#171411" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M47 8h6v8h8v6h-8v8h-6v-8h-8v-6h8z"/>
+  <path d="M35 37c0-7 6-12 15-12s15 5 15 12l-4 9H39z"/>
+  <path d="M39 43 26 61l5 8h38l5-8-13-18z"/>
+  <path d="M31 68h38l5 10H26zM22 80h56v8H22zM18 90h64v5H18z"/>
+ </g>
+</svg>
